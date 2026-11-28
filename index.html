@@ -1,3 +1,12 @@
+Read 
+Completed with input: {
+  "path": "C:\\Users\\Dell\\OneDrive\\Desktop\\nabeah\\privacy-policy\\index.html",
+  "forceReadLargeFiles": true
+}
+
+Yes—copy the entire code block below into the GitHub editor, replacing everything currently there. Check it begins with `<!doctype html>` and ends with `</html>`.
+
+```html
 <!doctype html>
 <html lang="en">
   <head>
@@ -161,7 +170,7 @@
       <header>
         <p class="brand">Nabeah</p>
         <h1>Privacy Policy</h1>
-        <p class="updated">Last updated: November 28, 2026</p>
+        <p class="updated">Last updated: November 29, 2026</p>
         <p class="intro">
           This policy describes information processed by the Nabeah mobile app,
           how the app uses it, and the choices available to you. It reflects the
@@ -187,8 +196,9 @@
             your display name and optional bio. Nabeah's Firestore user records
             also contain your email address, account ID, connection and
             connection-request IDs, and account creation or update timestamps.
-            Connection search uses an email address you enter to find a
-            registered user.
+            Connection search uses the exact email address you enter to find a
+            registered user. The app exposes only your account ID, email
+            address, and display name through its minimal profile directory.
           </li>
           <li>
             <strong>Groups.</strong> Group records can include a group name and
@@ -277,21 +287,26 @@
       <section>
         <h2>Who can see your information</h2>
         <p>
-          The app's sharing features let you select groups for a destination.
-          The app interface presents shared destinations to relevant group
-          members. Your profile, email, group activity, destination details, and
-          responses are processed by Firebase to operate those features.
+          Private user records and destinations you create are readable only
+          by your account. The profile directory contains only your account ID,
+          email address, and display name. Signed-in users can retrieve a
+          directory entry by its exact email address or account ID, but the
+          directory cannot be listed through the app.
         </p>
         <p class="notice">
-          <strong>Important access limitation:</strong> At the time this policy
-          was updated, Nabeah's Firestore rules allow any signed-in Nabeah user
-          to read records in the users, groups, and destinations collections.
-          The rules do not enforce the group-only visibility shown in the app
-          interface. As a result, information in those records—including
-          profile details and destination pins—may be accessible to any
-          authenticated app user, not only the people you selected. Do not put
-          sensitive information or locations in Nabeah. This limitation can
-          change if the service's access rules are updated.
+          <strong>Email lookup:</strong> A signed-in user who already knows
+          your exact registered email can retrieve your email address and
+          display name to send a connection request. The app does not provide
+          a directory-wide search.
+        </p>
+        <p>
+          Group records are available to their owners, current members,
+          invitees, and users involved in an administrator hand-off. A
+          destination shared to a group is stored in that group's records and
+          can be read by its creator, the group owner, and current group
+          members. Destination responses are stored with the corresponding
+          shared copy. Firebase enforces these access restrictions using
+          Firestore security rules.
         </p>
         <p>
           Firebase, Expo, and the platform map provider receive information
@@ -368,3 +383,4 @@
     </main>
   </body>
 </html>
+```
