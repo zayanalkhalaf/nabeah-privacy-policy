@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Privacy policy for Nabeah, a location and destination-sharing app."
+    >
+    <title>Privacy Policy | Nabeah</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+          Arial, sans-serif;
+        color: #1d2939;
+        background: #f4f7f6;
+        font-synthesis: none;
+        text-rendering: optimizeLegibility;
+        -webkit-font-smoothing: antialiased;
+        --green: #176b52;
+        --muted: #52616b;
+        --line: #e2e8e5;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        padding: 48px 20px;
+      }
+
+      main {
+        width: min(100%, 820px);
+        margin: 0 auto;
+        padding: clamp(24px, 5vw, 56px);
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: 20px;
+        box-shadow: 0 16px 48px rgb(22 46 37 / 7%);
+      }
+
+      header {
+        padding-bottom: 28px;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .brand {
+        margin: 0 0 12px;
+        color: var(--green);
+        font-size: 0.9rem;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+      }
+
+      h1,
+      h2 {
+        color: #172b24;
+        line-height: 1.25;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(2rem, 5vw, 2.8rem);
+        letter-spacing: -0.035em;
+      }
+
+      .updated {
+        margin: 12px 0 0;
+        color: var(--muted);
+        font-size: 0.95rem;
+      }
+
+      .intro {
+        margin: 24px 0 0;
+        color: #34443d;
+        font-size: 1.05rem;
+        line-height: 1.75;
+      }
+
+      section {
+        padding: 24px 0;
+        border-bottom: 1px solid var(--line);
+      }
+
+      section:last-of-type {
+        border-bottom: 0;
+      }
+
+      h2 {
+        margin: 0 0 12px;
+        font-size: 1.3rem;
+      }
+
+      p,
+      li {
+        color: #34443d;
+        font-size: 1rem;
+        line-height: 1.75;
+      }
+
+      p {
+        margin: 10px 0;
+      }
+
+      ul {
+        margin: 10px 0 0;
+        padding-left: 1.35rem;
+      }
+
+      li + li {
+        margin-top: 8px;
+      }
+
+      strong {
+        color: #22372e;
+      }
+
+      .notice {
+        margin: 18px 0 0;
+        padding: 16px 18px;
+        border-left: 4px solid #b45309;
+        border-radius: 8px;
+        background: #fff8eb;
+      }
+
+      a {
+        color: #075e9b;
+        text-decoration-thickness: 1px;
+        text-underline-offset: 3px;
+        overflow-wrap: anywhere;
+      }
+
+      a:focus-visible {
+        outline: 3px solid #176b52;
+        outline-offset: 3px;
+        border-radius: 2px;
+      }
+
+      footer {
+        padding-top: 8px;
+      }
+
+      @media (max-width: 520px) {
+        body {
+          padding: 16px 10px;
+        }
+
+        main {
+          border-radius: 14px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <p class="brand">Nabeah</p>
+        <h1>Privacy Policy</h1>
+        <p class="updated">Last updated: November 28, 2026</p>
+        <p class="intro">
+          This policy describes information processed by the Nabeah mobile app,
+          how the app uses it, and the choices available to you. It reflects the
+          app's current implementation and its configured service providers.
+        </p>
+      </header>
+
+      <section>
+        <h2>Information the app processes</h2>
+        <ul>
+          <li>
+            <strong>Account and sign-in information.</strong> When you create an
+            account or sign in, Firebase Authentication processes your email
+            address and password. The app uses your Firebase user ID and email
+            to identify your account. Firebase also sends verification and
+            password-reset emails when you request those features. The app
+            stores the signed-in authentication session on your device using
+            AsyncStorage; it does not save your password in its Firestore
+            records.
+          </li>
+          <li>
+            <strong>Profile and connections.</strong> Your profile can include
+            your display name and optional bio. Nabeah's Firestore user records
+            also contain your email address, account ID, connection and
+            connection-request IDs, and account creation or update timestamps.
+            Connection search uses an email address you enter to find a
+            registered user.
+          </li>
+          <li>
+            <strong>Groups.</strong> Group records can include a group name and
+            icon, the creator's account ID, member and invited-user IDs,
+            administrator hand-off information, and a creation timestamp.
+          </li>
+          <li>
+            <strong>Safety controls.</strong> If you block an account, its ID
+            is stored in a private Firestore block list associated with your
+            account, and the connection is removed in both directions. If you
+            report a user or destination, Nabeah stores your
+            account ID, the reported account ID, the reported content snapshot,
+            and the submission time in a moderation report.
+          </li>
+          <li>
+            <strong>Destinations you create or respond to.</strong> When you
+            place a pin, the app saves its latitude and longitude, the item
+            name, optional description, your account ID and display name, the
+            groups selected for sharing, and a creation timestamp. Accepting or
+            declining a proximity notification saves your response and its
+            timestamp against that destination.
+          </li>
+          <li>
+            <strong>Device location.</strong> After you grant foreground
+            location permission, the app reads your current location and
+            watches for location changes while using the app. It displays your
+            position on the map and compares it on your device with saved
+            destinations to decide when to show a proximity notification.
+            Nabeah's app code does not upload or save these live GPS readings to
+            Firestore. The app does not implement background location tracking.
+          </li>
+          <li>
+            <strong>Notifications.</strong> If you grant notification
+            permission, Nabeah schedules local notifications on your device.
+            They can include a destination's item name and the sharer's display
+            name. If you accept or decline, that response is saved to the
+            destination record. The app code schedules these notifications
+            locally and does not register a remote push-notification token.
+          </li>
+          <li>
+            <strong>Service and device information.</strong> Firebase,
+            Apple's or Google's native map service, and Expo's update service
+            may process network and technical information (such as IP address,
+            app version, device or platform details, and service logs) as
+            necessary to provide their services. Nabeah is configured to check
+            for app updates through Expo Updates.
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>How information is used and stored</h2>
+        <p>
+          Nabeah uses account information to authenticate you, maintain your
+          profile and connections, manage groups and invitations, display
+          destinations, and record destination responses. Firebase
+          Authentication and Cloud Firestore, services provided by Google,
+          process account and app records. The app keeps the authentication
+          session in device storage; profile, group, connection, and destination
+          records are stored in Firestore.
+        </p>
+        <p>
+          Safety reports are stored in Firestore for Nabeah to review. Reports
+          are available to the Nabeah service operator through the Firebase
+          project; they are not made public to other app users. Block lists are
+          used to remove connections, prevent new connection requests in the
+          app, and hide blocked users' shared destinations.
+        </p>
+        <p>
+          The app displays your live position and uses it on-device for map
+          display and proximity calculations. The native map provider may
+          receive map-region and marker coordinates needed to display the map,
+          including the current map area. The provider depends on platform and
+          configuration (Apple Maps on iOS or Google Maps on Android). Its own
+          handling of map requests and technical data is governed by that
+          provider's terms and privacy practices.
+        </p>
+        <p>
+          Nabeah does not sell personal information. The app source does not
+          initialize Firebase Analytics or an advertising or crash-reporting
+          SDK. Firebase, Expo, and map providers may nevertheless process
+          service-related technical information under their own practices.
+        </p>
+      </section>
+
+      <section>
+        <h2>Who can see your information</h2>
+        <p>
+          The app's sharing features let you select groups for a destination.
+          The app interface presents shared destinations to relevant group
+          members. Your profile, email, group activity, destination details, and
+          responses are processed by Firebase to operate those features.
+        </p>
+        <p class="notice">
+          <strong>Important access limitation:</strong> At the time this policy
+          was updated, Nabeah's Firestore rules allow any signed-in Nabeah user
+          to read records in the users, groups, and destinations collections.
+          The rules do not enforce the group-only visibility shown in the app
+          interface. As a result, information in those records—including
+          profile details and destination pins—may be accessible to any
+          authenticated app user, not only the people you selected. Do not put
+          sensitive information or locations in Nabeah. This limitation can
+          change if the service's access rules are updated.
+        </p>
+        <p>
+          Firebase, Expo, and the platform map provider receive information
+          needed to provide their respective services. Nabeah does not use
+          advertising networks or sell your information.
+        </p>
+      </section>
+
+      <section>
+        <h2>Your choices and requests</h2>
+        <ul>
+          <li>
+            <strong>Location and notifications:</strong> You can deny or revoke
+            location and notification permissions in your device settings.
+            Location permission is needed for the location map and proximity
+            features; notification permission controls local alerts.
+          </li>
+          <li>
+            <strong>Profile and shared content:</strong> You can edit your
+            display name and bio, delete destinations you created, remove
+            connections, and leave or delete groups using the app's available
+            controls. Signing out does not delete your account or records.
+          </li>
+          <li>
+            <strong>Report and block:</strong> Use the Report or Block controls
+            on a shared destination, or the Safety options for a connection.
+            Reports are reviewed by Nabeah. You can unblock accounts from the
+            Blocked accounts section of your profile; unblocking does not
+            automatically reconnect you.
+          </li>
+          <li>
+            <strong>Account and data requests:</strong> Nabeah does not
+            currently provide an in-app data-export tool. To request access to
+            or correction of your information, email
+            <a href="mailto:zayanalkhalaf7@gmail.com">zayanalkhalaf7@gmail.com</a>.
+            To delete your account, open Profile in the app, choose Delete
+            Account, confirm, and enter your password. Account deletion removes
+            your sign-in account, profile, connection references, destinations
+            you created, and your recorded destination responses. Your
+            memberships, invitations, and pending group-admin offers are
+            removed. Groups you own with members are handed to the first
+            remaining member; empty groups are deleted. Do not send your
+            password by email. Signing out or uninstalling the app alone does
+            not delete your account or records.
+          </li>
+          <li>
+            <strong>Retention:</strong> The app has no automatic account-data
+            deletion for inactive accounts or published retention schedule.
+            When the in-app account deletion completes, Nabeah deletes the
+            Firebase Authentication account and removes the account's personal
+            Firestore records. Groups transferred to remaining members stay in
+            Firestore for those members. Firebase or other providers may retain
+            service logs or backups under their own retention practices.
+            Moderation reports may be retained to review reports and enforce
+            safety rules. Another user's block list may retain your account ID
+            after deletion as a safety record.
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Contact</h2>
+        <p>
+          For privacy questions or requests, contact
+          <a href="mailto:zayanalkhalaf7@gmail.com">zayanalkhalaf7@gmail.com</a>.
+        </p>
+      </section>
+
+      <footer>
+        <p class="updated">
+          We will update this page if Nabeah's data practices change.
+        </p>
+      </footer>
+    </main>
+  </body>
+</html>
